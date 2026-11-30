@@ -9,6 +9,10 @@ public record IngredientDto(
     [property: JsonPropertyName("name")] string Name,
     [property: JsonPropertyName("category")] string Category,
     [property: JsonPropertyName("allergens")] IReadOnlyList<string> Allergens,
+    [property: JsonPropertyName("default_serving_g")] int DefaultServingG,
+    [property: JsonPropertyName("prep_minutes")] int PrepMinutes,
+    [property: JsonPropertyName("cook_minutes")] int CookMinutes,
+    [property: JsonPropertyName("cooking_step")] string CookingStep,
     [property: JsonPropertyName("nutrition_per_100g")] NutritionDto NutritionPer100G,
     [property: JsonPropertyName("created_date")] DateTime CreatedDate,
     [property: JsonPropertyName("updated_date")] DateTime UpdatedDate);
@@ -24,10 +28,18 @@ public record CreateIngredientRequest(
     [property: JsonPropertyName("name"), Required, MaxLength(100)] string Name,
     [property: JsonPropertyName("category"), Required, MaxLength(50)] string Category,
     [property: JsonPropertyName("allergens"), Required, MaxLength(20), MaxElementLength(50)] List<string> Allergens,
+    [property: JsonPropertyName("default_serving_g"), Range(1, 1000)] int DefaultServingG,
+    [property: JsonPropertyName("prep_minutes"), Range(0, 1440)] int PrepMinutes,
+    [property: JsonPropertyName("cook_minutes"), Range(0, 1440)] int CookMinutes,
+    [property: JsonPropertyName("cooking_step"), Required, MaxLength(500)] string CookingStep,
     [property: JsonPropertyName("nutrition_per_100g"), Required] NutritionDto NutritionPer100G);
 
 public record UpdateIngredientRequest(
     [property: JsonPropertyName("name"), Required, MaxLength(100)] string Name,
     [property: JsonPropertyName("category"), Required, MaxLength(50)] string Category,
     [property: JsonPropertyName("allergens"), Required, MaxLength(20), MaxElementLength(50)] List<string> Allergens,
+    [property: JsonPropertyName("default_serving_g"), Range(1, 1000)] int DefaultServingG,
+    [property: JsonPropertyName("prep_minutes"), Range(0, 1440)] int PrepMinutes,
+    [property: JsonPropertyName("cook_minutes"), Range(0, 1440)] int CookMinutes,
+    [property: JsonPropertyName("cooking_step"), Required, MaxLength(500)] string CookingStep,
     [property: JsonPropertyName("nutrition_per_100g"), Required] NutritionDto NutritionPer100G);

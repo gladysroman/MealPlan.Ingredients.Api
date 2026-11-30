@@ -4,6 +4,10 @@
     "name": "Chicken",
     "category": "protein",
     "allergens": [],
+    "default_serving_g": 150,
+    "prep_minutes": 5,
+    "cook_minutes": 20,
+    "cooking_step": "Grill the chicken ({amount}) until it reaches 165°F.",
     "nutrition_per_100g": {
       "calories": 165,
       "carbs_g": 0,
@@ -18,6 +22,10 @@
     "name": "Salmon",
     "category": "protein",
     "allergens": ["fish"],
+    "default_serving_g": 150,
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "cooking_step": "Bake the salmon ({amount}) at 400°F for 12 minutes.",
     "nutrition_per_100g": {
       "calories": 208,
       "carbs_g": 0,
@@ -32,6 +40,10 @@
     "name": "Large Egg",
     "category": "protein",
     "allergens": ["egg"],
+    "default_serving_g": 100,
+    "prep_minutes": 2,
+    "cook_minutes": 8,
+    "cooking_step": "Boil the eggs ({amount}) for 8 minutes.",
     "nutrition_per_100g": {
       "calories": 143,
       "carbs_g": 0.7,
@@ -46,6 +58,10 @@
     "name": "Tofu",
     "category": "protein",
     "allergens": ["soy"],
+    "default_serving_g": 120,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "cooking_step": "Pan-fry the tofu ({amount}) for 15 minutes, turning until golden.",
     "nutrition_per_100g": {
       "calories": 76,
       "carbs_g": 1.9,
@@ -60,6 +76,10 @@
     "name": "Whole Milk",
     "category": "dairy",
     "allergens": ["milk"],
+    "default_serving_g": 240,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "cooking_step": "Serve the milk ({amount}) cold.",
     "nutrition_per_100g": {
       "calories": 61,
       "carbs_g": 4.8,
@@ -74,6 +94,10 @@
     "name": "Cheddar Cheese",
     "category": "dairy",
     "allergens": ["milk"],
+    "default_serving_g": 30,
+    "prep_minutes": 2,
+    "cook_minutes": 0,
+    "cooking_step": "Slice or grate the cheddar ({amount}).",
     "nutrition_per_100g": {
       "calories": 403,
       "carbs_g": 1.3,
@@ -88,6 +112,10 @@
     "name": "Greek Yogurt",
     "category": "dairy",
     "allergens": ["milk"],
+    "default_serving_g": 170,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "cooking_step": "Serve the Greek yogurt ({amount}) chilled.",
     "nutrition_per_100g": {
       "calories": 59,
       "carbs_g": 3.6,
@@ -102,6 +130,10 @@
     "name": "Broccoli",
     "category": "vegetable",
     "allergens": [],
+    "default_serving_g": 100,
+    "prep_minutes": 5,
+    "cook_minutes": 8,
+    "cooking_step": "Steam the broccoli ({amount}) for 8 minutes.",
     "nutrition_per_100g": {
       "calories": 34,
       "carbs_g": 6.6,
@@ -116,6 +148,10 @@
     "name": "Spinach",
     "category": "vegetable",
     "allergens": [],
+    "default_serving_g": 60,
+    "prep_minutes": 3,
+    "cook_minutes": 3,
+    "cooking_step": "Sauté the spinach ({amount}) for 3 minutes until wilted.",
     "nutrition_per_100g": {
       "calories": 23,
       "carbs_g": 3.6,
@@ -130,6 +166,10 @@
     "name": "Carrot",
     "category": "vegetable",
     "allergens": [],
+    "default_serving_g": 100,
+    "prep_minutes": 5,
+    "cook_minutes": 25,
+    "cooking_step": "Roast the carrots ({amount}) at 425°F for 25 minutes.",
     "nutrition_per_100g": {
       "calories": 41,
       "carbs_g": 9.6,
@@ -144,6 +184,10 @@
     "name": "Banana",
     "category": "fruit",
     "allergens": [],
+    "default_serving_g": 120,
+    "prep_minutes": 1,
+    "cook_minutes": 0,
+    "cooking_step": "Peel and slice the banana ({amount}).",
     "nutrition_per_100g": {
       "calories": 89,
       "carbs_g": 22.8,
@@ -158,6 +202,10 @@
     "name": "Blueberries",
     "category": "fruit",
     "allergens": [],
+    "default_serving_g": 75,
+    "prep_minutes": 1,
+    "cook_minutes": 0,
+    "cooking_step": "Rinse the blueberries ({amount}).",
     "nutrition_per_100g": {
       "calories": 57,
       "carbs_g": 14.5,
@@ -172,6 +220,10 @@
     "name": "Avocado",
     "category": "fruit",
     "allergens": [],
+    "default_serving_g": 70,
+    "prep_minutes": 3,
+    "cook_minutes": 0,
+    "cooking_step": "Halve, pit, and slice the avocado ({amount}).",
     "nutrition_per_100g": {
       "calories": 160,
       "carbs_g": 8.5,
@@ -186,6 +238,10 @@
     "name": "Brown Rice",
     "category": "grain",
     "allergens": [],
+    "default_serving_g": 150,
+    "prep_minutes": 2,
+    "cook_minutes": 40,
+    "cooking_step": "Simmer the brown rice ({amount}) for 40 minutes until tender.",
     "nutrition_per_100g": {
       "calories": 111,
       "carbs_g": 23,
@@ -200,6 +256,10 @@
     "name": "Rolled Oats",
     "category": "grain",
     "allergens": ["gluten"],
+    "default_serving_g": 40,
+    "prep_minutes": 1,
+    "cook_minutes": 5,
+    "cooking_step": "Simmer the oats ({amount}) in water for 5 minutes.",
     "nutrition_per_100g": {
       "calories": 389,
       "carbs_g": 66.3,
@@ -214,6 +274,10 @@
     "name": "Whole Wheat Bread",
     "category": "grain",
     "allergens": ["gluten", "wheat"],
+    "default_serving_g": 60,
+    "prep_minutes": 1,
+    "cook_minutes": 2,
+    "cooking_step": "Toast the bread ({amount}) for 2 minutes.",
     "nutrition_per_100g": {
       "calories": 247,
       "carbs_g": 41.3,
@@ -228,6 +292,10 @@
     "name": "Almonds",
     "category": "nuts_and_seeds",
     "allergens": ["tree_nuts"],
+    "default_serving_g": 28,
+    "prep_minutes": 1,
+    "cook_minutes": 0,
+    "cooking_step": "Chop the almonds ({amount}) and sprinkle on top.",
     "nutrition_per_100g": {
       "calories": 579,
       "carbs_g": 21.6,
@@ -242,6 +310,10 @@
     "name": "Peanut Butter",
     "category": "nuts_and_seeds",
     "allergens": ["peanuts"],
+    "default_serving_g": 32,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "cooking_step": "Spread the peanut butter ({amount}).",
     "nutrition_per_100g": {
       "calories": 588,
       "carbs_g": 20,
@@ -256,6 +328,10 @@
     "name": "Olive Oil",
     "category": "fat_and_oil",
     "allergens": [],
+    "default_serving_g": 14,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "cooking_step": "Drizzle the olive oil ({amount}).",
     "nutrition_per_100g": {
       "calories": 884,
       "carbs_g": 0,
@@ -270,6 +346,10 @@
     "name": "Garlic",
     "category": "spice",
     "allergens": [],
+    "default_serving_g": 6,
+    "prep_minutes": 2,
+    "cook_minutes": 1,
+    "cooking_step": "Mince the garlic ({amount}) and cook for 1 minute until fragrant.",
     "nutrition_per_100g": {
       "calories": 149,
       "carbs_g": 33.1,
@@ -278,5 +358,113 @@
     },
     "created_date": "2026-01-10",
     "updated_date": "2026-01-10"
+  },
+  {
+    "ingredient_id": "ing_021",
+    "name": "Steak",
+    "category": "protein",
+    "allergens": [],
+    "default_serving_g": 170,
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "cooking_step": "Pan-sear the steak ({amount}) for 4 minutes per side, then rest it for 4 minutes.",
+    "nutrition_per_100g": {
+      "calories": 244,
+      "carbs_g": 0,
+      "protein_g": 27,
+      "fat_g": 14.2
+    },
+    "created_date": "2026-11-29",
+    "updated_date": "2026-11-29"
+  },
+  {
+    "ingredient_id": "ing_022",
+    "name": "Potato",
+    "category": "vegetable",
+    "allergens": [],
+    "default_serving_g": 200,
+    "prep_minutes": 10,
+    "cook_minutes": 45,
+    "cooking_step": "Bake the potatoes ({amount}) at 425°F for 45 minutes.",
+    "nutrition_per_100g": {
+      "calories": 77,
+      "carbs_g": 17.5,
+      "protein_g": 2,
+      "fat_g": 0.1
+    },
+    "created_date": "2026-11-29",
+    "updated_date": "2026-11-29"
+  },
+  {
+    "ingredient_id": "ing_023",
+    "name": "Pasta",
+    "category": "grain",
+    "allergens": ["gluten", "wheat"],
+    "default_serving_g": 140,
+    "prep_minutes": 1,
+    "cook_minutes": 10,
+    "cooking_step": "Boil the pasta ({amount}) for 10 minutes, then drain.",
+    "nutrition_per_100g": {
+      "calories": 158,
+      "carbs_g": 30.9,
+      "protein_g": 5.8,
+      "fat_g": 0.9
+    },
+    "created_date": "2026-11-29",
+    "updated_date": "2026-11-29"
+  },
+  {
+    "ingredient_id": "ing_024",
+    "name": "BBQ Sauce",
+    "category": "sauce",
+    "allergens": [],
+    "default_serving_g": 45,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "cooking_step": "Serve with BBQ sauce ({amount}).",
+    "nutrition_per_100g": {
+      "calories": 172,
+      "carbs_g": 40.8,
+      "protein_g": 0.8,
+      "fat_g": 0.6
+    },
+    "created_date": "2026-11-29",
+    "updated_date": "2026-11-29"
+  },
+  {
+    "ingredient_id": "ing_025",
+    "name": "Marinara Sauce",
+    "category": "sauce",
+    "allergens": [],
+    "default_serving_g": 60,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "cooking_step": "Serve with marinara sauce ({amount}).",
+    "nutrition_per_100g": {
+      "calories": 50,
+      "carbs_g": 8,
+      "protein_g": 1.4,
+      "fat_g": 1.7
+    },
+    "created_date": "2026-11-29",
+    "updated_date": "2026-11-29"
+  },
+  {
+    "ingredient_id": "ing_026",
+    "name": "Teriyaki Sauce",
+    "category": "sauce",
+    "allergens": ["soy", "wheat"],
+    "default_serving_g": 30,
+    "prep_minutes": 0,
+    "cook_minutes": 0,
+    "cooking_step": "Serve with teriyaki sauce ({amount}).",
+    "nutrition_per_100g": {
+      "calories": 89,
+      "carbs_g": 15.6,
+      "protein_g": 5.9,
+      "fat_g": 0
+    },
+    "created_date": "2026-11-29",
+    "updated_date": "2026-11-29"
   }
 ]
