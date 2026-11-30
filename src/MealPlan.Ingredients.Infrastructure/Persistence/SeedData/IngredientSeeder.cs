@@ -26,6 +26,10 @@ internal static class IngredientSeeder
             Name = record.Name,
             Category = record.Category,
             Allergens = record.Allergens,
+            DefaultServingG = record.DefaultServingG,
+            PrepMinutes = record.PrepMinutes,
+            CookMinutes = record.CookMinutes,
+            CookingStep = record.CookingStep,
             NutritionPer100G = new NutritionInfo
             {
                 Calories = record.NutritionPer100G.Calories,

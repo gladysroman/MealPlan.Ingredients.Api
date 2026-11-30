@@ -56,6 +56,10 @@ public static class IngredientsEndpoints
         ingredient.Name,
         ingredient.Category,
         ingredient.Allergens,
+        ingredient.DefaultServingG,
+        ingredient.PrepMinutes,
+        ingredient.CookMinutes,
+        ingredient.CookingStep,
         new NutritionDto(
             ingredient.NutritionPer100G.Calories,
             ingredient.NutritionPer100G.CarbsG,

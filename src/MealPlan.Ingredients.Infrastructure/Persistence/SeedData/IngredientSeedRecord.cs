@@ -16,6 +16,18 @@ internal sealed class IngredientSeedRecord
     [JsonPropertyName("allergens")]
     public List<string> Allergens { get; init; } = [];
 
+    [JsonPropertyName("default_serving_g")]
+    public int DefaultServingG { get; init; }
+
+    [JsonPropertyName("prep_minutes")]
+    public int PrepMinutes { get; init; }
+
+    [JsonPropertyName("cook_minutes")]
+    public int CookMinutes { get; init; }
+
+    [JsonPropertyName("cooking_step")]
+    public string CookingStep { get; init; } = string.Empty;
+
     [JsonPropertyName("nutrition_per_100g")]
     public NutritionSeedRecord NutritionPer100G { get; init; } = new();
 

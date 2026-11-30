@@ -19,6 +19,10 @@ public class IngredientsService(IIngredientRepository repository)
             Name = request.Name,
             Category = request.Category,
             Allergens = request.Allergens,
+            DefaultServingG = request.DefaultServingG,
+            PrepMinutes = request.PrepMinutes,
+            CookMinutes = request.CookMinutes,
+            CookingStep = request.CookingStep,
             NutritionPer100G = new NutritionInfo
             {
                 Calories = request.NutritionPer100G.Calories,
@@ -44,6 +48,10 @@ public class IngredientsService(IIngredientRepository repository)
         existing.Name = request.Name;
         existing.Category = request.Category;
         existing.Allergens = request.Allergens;
+        existing.DefaultServingG = request.DefaultServingG;
+        existing.PrepMinutes = request.PrepMinutes;
+        existing.CookMinutes = request.CookMinutes;
+        existing.CookingStep = request.CookingStep;
         existing.NutritionPer100G = new NutritionInfo
         {
             Calories = request.NutritionPer100G.Calories,

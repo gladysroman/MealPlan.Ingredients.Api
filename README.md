@@ -28,6 +28,21 @@ All under `/ingredients`:
 | `PUT`    | `/{id}` | 200 with the updated ingredient, 400, 401, or 404          |
 | `DELETE` | `/{id}` | 204, 401, or 404                                           |
 
+## Ingredient fields
+
+| Field                | Rule                                                                     |
+| -------------------- | ------------------------------------------------------------------------ |
+| `name`               | Required, max 100                                                        |
+| `category`           | Required, max 50 (for example `protein`, `vegetable`, `grain`, `sauce`)  |
+| `allergens`          | Required, max 20 entries, each max 50 characters                         |
+| `default_serving_g`  | Grams in one person's serving, 1 to 1000                                 |
+| `prep_minutes`       | Minutes to prepare, 0 to 1440                                            |
+| `cook_minutes`       | Minutes to cook, 0 to 1440                                               |
+| `cooking_step`       | Required, max 500. One sentence on how it is cooked. `{amount}` is replaced by the client with the amount in grams |
+| `nutrition_per_100g` | Required: `calories` 0 to 1000, `carbs_g`, `protein_g`, `fat_g` 0 to 100 |
+
+The starter cooking times, portions and nutrition values in the seed file are estimates.
+
 ## Sign-in
 
 Reading is open to everyone. `POST`, `PUT` and `DELETE` need a signed-in user and answer 401
